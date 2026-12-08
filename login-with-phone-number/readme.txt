@@ -2,7 +2,7 @@
 Contributors: glboy
 Requires at least: 5.9
 Tested up to: 7.1
-Stable tag: 1.8.82
+Stable tag: 1.8.85
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: otp login, phone number login, sms verification, otp verification, passwordless login
@@ -53,19 +53,90 @@ Works seamlessly with WordPress and is fully compatible with WooCommerce login, 
 ### 📱 PRO SMS GATEWAYS
 
 * Twilio
+* Vonage
+* MessageBird (Bird)
+* Plivo
+* Sinch
+* Infobip
+* Telnyx
+* Bandwidth
+* AWS SNS
+* ClickSend
+* Textmagic
+* BulkSMS
+* SMSGlobal
+* Clickatell
+* Telesign
+* CM.com
+* Routee
+* SMS.to
+* Mitto
+* Mobivate
+* Kudosity
+* Burst SMS
+* Cellcast
+* Mailjet SMS
+* Zipwhip
+* Pinpoint
 * MSG91
-* WhatsApp via UltraMessage
-* Telegram
-* Alibabacloud
-* MessageBird
-* Trustsignal
-* Taqnyat (Arabic)
 * 2Factor
 * Textlocal
-* Vonage
-* SMS.ir
-* MelliPayamak
-* FarazSMS
+* Gupshup
+* Fast2SMS
+* Kaleyra
+* Karix
+* Exotel
+* Pinnacle SMS
+* TrustSignal
+* eSMS
+* SpeedSMS
+* Zenziva
+* Semaphore
+* Movider
+* ThaiBulkSMS
+* Unifonic
+* Taqnyat
+* Msegat
+* Mshastra
+* Oursms
+* SMSAPI
+* seven
+* OVHcloud
+* Brevo
+* Esendex
+* LINK Mobility
+* GatewayAPI
+* Messente
+* Lox24
+* SMSmode
+* SMS Factor
+* Lleida.net
+* SMS.RU
+* SMSC
+* SMS Aero
+* Turbosms
+* Mobizon
+* Africa's Talking
+* Termii
+* Hubtel
+* Arkesel
+* mNotify
+* Beem
+* Zenvia
+* Take Blip
+* Movile
+* Alibaba Cloud
+* Tencent Cloud
+* Huawei Cloud
+* Yunpian
+* NHN Cloud
+* Solapi
+* Aligo
+* Iletimerkezi
+* Mutlucell
+* Verimor
+* WhatsApp
+* Telegram
 
 ---
 
@@ -189,6 +260,15 @@ Through the Patchstack Vulnerability Disclosure Program: [Report a vulnerability
 5. Compatible with WooCommerce checkout
 
 == Changelog ==
+
+= 1.8.85 =
+* Expanded the list of PRO SMS gateways (international providers) in the Free vs PRO comparison and the readme.
+
+= 1.8.84 =
+* Updated the gateway names shown in the Free vs PRO comparison and the PRO gateway list.
+
+= 1.8.83 =
+* Maintenance release: version bump, no functional changes.
 
 = 1.8.82 =
 * New: clearer PRO upgrade notice on the plugin's own settings pages (names the premium gateways, direct "Get PRO" button) and a "Go PRO" link in the plugins list. Nothing in the free plugin is locked or removed.
